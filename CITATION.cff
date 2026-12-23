@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use TopoFin, please cite it using the metadata below."
+type: software
+title: "Persistent Homology Signals of Equity Crashes Track Volatility and the Market Mode: The TopoFin Out-of-Sample Audit"
+authors:
+  - given-names: "Naseem Zoha"
+    family-names: "Ansari"
+    affiliation: "Department of Mathematics, Sikkim University, Gangtok, India"
+  - given-names: "Amit"
+    family-names: "Chakraborty"
+    email: "achakraborty@cus.ac.in"
+    affiliation: "Department of Mathematics, Sikkim University, Gangtok, India"
+abstract: "A reproducible, real-time, out-of-sample audit framework for evaluating persistent homology (PH) early-warning indicators of equity market crashes across 24 US and Indian equities (2005-2026) and 7 and 9 global equity indices (2000-2026)."
+keywords:
+  - persistent-homology
+  - topological-data-analysis
+  - econophysics
+  - financial-crashes
+  - volatility
+  - random-matrix-theory
+  - quantitative-finance
+license: MIT
+date-released: "2026-12-23"
