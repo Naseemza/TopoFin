@@ -1,0 +1,5 @@
+Dataset,True_Betti1,MPB1_alpha020,Eps_alpha020,Exact_Match_At_Eps,MPB1_alpha100,Eps_alpha100,H1_Total_Persistence
+Noisy Unit Circle (S1),1,1,0.8659,1,1,0.8659,1.4709
+Noisy Figure-Eight (S1 v S1),2,2,0.9219,1,2,0.9219,2.7248
+Lorenz Attractor (3D),2,2,0.7942,1,1,1.1121,2.0464
+3D Gaussian White Noise,0,2,1.151,0,1,1.5749,5.312

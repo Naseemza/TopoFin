@@ -1,0 +1,7 @@
+Model_A,Model_B,Mean_A,Mean_B,Mean_Diff,Wilcoxon_p
+HAR-RV,Signed H1 Tot.,0.5842,0.5809,0.0033,0.47317
+HAR-RV,WIN_Z H1 Tot.,0.5842,0.5057,0.0785,1e-05
+HAR-RV,Vol-Resid H1,0.5842,0.5213,0.0629,2e-05
+HAR-RV,Unsigned Topo,0.5842,0.5166,0.0677,0.0
+Signed H1 Tot.,Unsigned Topo,0.5809,0.5166,0.0644,0.0
+HAR-RV (VolNorm),WIN_Z H1 (VolNorm),0.3853,0.5293,-0.1441,0.0
